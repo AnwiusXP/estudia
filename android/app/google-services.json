@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "838970574863",
+    "firebase_url": "https://crudfirebase-83392-default-rtdb.firebaseio.com",
+    "project_id": "crudfirebase-83392",
+    "storage_bucket": "crudfirebase-83392.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:838970574863:android:9bdfbdf98c9ca1e672fb7a",
+        "android_client_info": {
+          "package_name": "com.company.estudia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKn9wHj0ylLES-vKxIYQ7fmqiwTNMwSTw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:838970574863:android:15f8a1c8f1b9b06e72fb7a",
+        "android_client_info": {
+          "package_name": "com.example.app_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKn9wHj0ylLES-vKxIYQ7fmqiwTNMwSTw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:838970574863:android:aa47586205a4996972fb7a",
+        "android_client_info": {
+          "package_name": "com.example.estudia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKn9wHj0ylLES-vKxIYQ7fmqiwTNMwSTw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
